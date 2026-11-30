@@ -1,0 +1,1 @@
+My own crawler backup: bilibili-Crawler-Keywords crawls based on input keywords, while bilibili-Crawler downloads the corresponding video directly by inputting the BV number.Other websites can also directly apply this method. Analyze the structure of the webpage and add delays or message headers to achieve the same effect.
